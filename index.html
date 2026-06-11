@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forest Retreat — Аренда премиальных домиков для отдыха</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header_inner">
+      <a href="#" class="logo">
+        <span class="logo_icon">&#9650;</span>
+        <span class="logo_text">Лесная<span class="logo_text-accent">Резиденция</span></span>
+      </a>
+      <nav class="nav">
+        <ul class="nav_list">
+          <li class="nav_item"><a href="#hero" class="nav_link"><span>01</span> Главная</a></li>
+          <li class="nav_item"><a href="#about" class="nav_link"><span>02</span> О нас</a></li>
+          <li class="nav_item"><a href="#catalog" class="nav_link"><span>03</span> Резиденции</a></li>
+          <li class="nav_item"><a href="#virtual-tour" class="nav_link"><span>04</span> 3D-Тур</a></li>
+          <li class="nav_item"><a href="#contacts" class="nav_link"><span>05</span> Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="#contacts" class="header_cta">Забронировать</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero_media">
+        <img src="./images/banner.png" alt="Премиальный дом в лесу" class="hero_image">
+        <div class="hero_overlay"></div>
+      </div>
+      <div class="hero_content">
+        <div class="container">
+          <span class="hero_badge">Эксклюзивное предложение</span>
+          <h1 class="hero_title">
+            <span class="hero_title-line">Обретите свою</span>
+            <span class="hero_title-line hero_title-line--accent">тишину в лесу</span>
+          </h1>
+          <p class="hero_subtitle">Изысканные резиденции для глубокого отдыха. Всего 3 домика на 40 гектарах заповедного леса.</p>
+          <div class="hero_actions">
+            <a href="#catalog" class="btn btn--primary">Исследовать резиденции</a>
+            <a href="#virtual-tour" class="btn btn--ghost">
+              <span class="btn_icon">▶</span>
+              Смотреть 3D-тур
+            </a>
+          </div>
+          <div class="hero_stats">
+            <div class="stat">
+              <span class="stat_number">40</span>
+              <span class="stat_label">гектаров леса</span>
+            </div>
+            <div class="stat">
+              <span class="stat_number">3</span>
+              <span class="stat_label">резиденции</span>
+            </div>
+            <div class="stat">
+              <span class="stat_number">5★</span>
+              <span class="stat_label">сервис</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero_scroll">
+        <span>скролльте вниз</span>
+        <div class="hero_scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section_header">
+          <span class="section_tag">Почему мы</span>
+          <h2 class="section_title">Три принципа идеального отдыха</h2>
+        </div>
+        <div class="about_grid">
+          <div class="about-card">
+            <div class="about-card_number">01</div>
+            <div class="about-card_icon-wrap">
+              <span class="about-card_icon">🌿</span>
+            </div>
+            <h3 class="about-card_title">Полное уединение</h3>
+            <p class="about-card_desc">Каждая резиденция скрыта за вековыми елями. Вы не увидите соседей, только лес и небо. Расстояние между домами — не менее 200 метров.</p>
+            <a href="#" class="about-card_link">Узнать больше →</a>
+          </div>
+          <div class="about-card about-card--featured">
+            <div class="about-card_number">02</div>
+            <div class="about-card_icon-wrap">
+              <span class="about-card_icon">✨</span>
+            </div>
+            <h3 class="about-card_title">Дизайнерский интерьер</h3>
+            <p class="about-card_desc">Каждый дом — авторский проект. Натуральное дерево, камень, живой огонь, панорамное остекление. Мебель и декор от европейских мастеров.</p>
+            <a href="#" class="about-card_link">Смотреть галерею →</a>
+          </div>
+          <div class="about-card">
+            <div class="about-card_number">03</div>
+            <div class="about-card_icon-wrap">
+              <span class="about-card_icon">🛎️</span>
+            </div>
+            <h3 class="about-card_title">Консьерж-сервис</h3>
+            <p class="about-card_desc">Персональный менеджер на связи 24/7. Организуем трансфер, доставку из ресторана, спа-процедуры и любые пожелания за 15 минут.</p>
+            <a href="#" class="about-card_link">Узнать больше →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="container">
+        <div class="section_header">
+          <span class="section_tag">Наши резиденции</span>
+          <h2 class="section_title">Выберите свой сценарий отдыха</h2>
+        </div>
+        <div class="catalog_grid">
+          <!-- Карточка 1 -->
+          <article class="house-card">
+            <div class="house-card_media">
+              <img src="./images/card1.png" alt="Резиденция Cedar" class="house-card_image">
+              <span class="house-card_badge">Топ-выбор</span>
+            </div>
+            <div class="house-card_body">
+              <div class="house-card_header">
+                <h3 class="house-card_name">Cedar Residence</h3>
+                <span class="house-card_rating">★ 4.9</span>
+              </div>
+              <p class="house-card_desc">Рубленый дом из канадского кедра. Две спальни, кухня-гостиная с камином, терраса с видом на озеро.</p>
+              <div class="house-card_tags">
+                <span>2 спальни</span>
+                <span>Камин</span>
+                <span>Озеро</span>
+                <span>120 м²</span>
+              </div>
+              <div class="house-card_footer">
+                <span class="house-card_price">16 000 ₽ <span>/ сутки</span></span>
+                <a href="#contacts" class="btn btn--outline">Забронировать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="house-card">
+            <div class="house-card_media">
+              <img src="./images/card2.png" alt="Резиденция Forest Villa" class="house-card_image">
+            </div>
+            <div class="house-card_body">
+              <div class="house-card_header">
+                <h3 class="house-card_name">Forest Villa</h3>
+                <span class="house-card_rating">★ 5.0</span>
+              </div>
+              <p class="house-card_desc">Двухэтажная вилла для большой семьи. Три спальни, детская зона, полностью оборудованная кухня, мангал.</p>
+              <div class="house-card_tags">
+                <span>3 спальни</span>
+                <span>Детская</span>
+                <span>Мангал</span>
+                <span>180 м²</span>
+              </div>
+              <div class="house-card_footer">
+                <span class="house-card_price">24 000 ₽ <span>/ сутки</span></span>
+                <a href="#contacts" class="btn btn--outline">Забронировать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="house-card">
+            <div class="house-card_media">
+              <img src="./images/card3.png" alt="Резиденция Lake Studio" class="house-card_image">
+              <span class="house-card_badge house-card_badge--romantic">Для двоих</span>
+            </div>
+            <div class="house-card_body">
+              <div class="house-card_header">
+                <h3 class="house-card_name">Lake Studio</h3>
+                <span class="house-card_rating">★ 4.8</span>
+              </div>
+              <p class="house-card_desc">Студия с панорамным остеклением прямо у кромки воды. Джакузи, терраса для завтраков, камин.</p>
+              <div class="house-card_tags">
+                <span>Студия</span>
+                <span>Джакузи</span>
+                <span>У озера</span>
+                <span>75 м²</span>
+              </div>
+              <div class="house-card_footer">
+                <span class="house-card_price">19 000 ₽ <span>/ сутки</span></span>
+                <a href="#contacts" class="btn btn--outline">Забронировать</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<div class="vt-container">
+    <div class="vt-header">
+      <span class="section_tag" style="margin-bottom: 8px;">Оцените атмосферу</span>
+      <h1>Виртуальная экскурсия по резиденции</h1>
+      <p>Вращайте мышью или пальцем. Кликайте на стрелки, чтобы перемещаться между комнатами.</p>
+    </div>
+
+    <div class="vt-wrapper">
+      
+      <div class="vt-rooms">
+        <div class="vt-rooms-title">Выберите комнату</div>
+        
+        <div class="vt-room active" data-scene="exterior">
+          <div class="vt-room-icon">🌲</div>
+          <div class="vt-room-info">
+            <h4>Экстерьер</h4>
+            <span>Вид снаружи</span>
+          </div>
+        </div>
+
+        <div class="vt-room" data-scene="living">
+          <div class="vt-room-icon">🔥</div>
+          <div class="vt-room-info">
+            <h4>Гостиная</h4>
+            <span>Камин и панорама</span>
+          </div>
+        </div>
+
+        <div class="vt-room" data-scene="bedroom">
+          <div class="vt-room-icon">🛏️</div>
+          <div class="vt-room-info">
+            <h4>Спальня</h4>
+            <span>Главная</span>
+          </div>
+        </div>
+
+        <div class="vt-room" data-scene="terrace">
+          <div class="vt-room-icon">🌿</div>
+          <div class="vt-room-info">
+            <h4>Терраса</h4>
+            <span>Вид на озеро и джакузи</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="vt-viewer">
+        <div id="panorama"></div>
+
+        <div class="vt-current-room">
+          <span id="current-room-name">Экстерьер</span>
+        </div>
+
+        <div class="vt-controls">
+          <button class="vt-btn" onclick="viewer.toggleFullscreen()">
+            ⛶ Полный экран
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="vt-info">
+      <strong>Как пользоваться:</strong> Зажмите левую кнопку мыши и двигайте влево/вправо. 
+      На телефоне — водите пальцем. Кликайте на белые стрелки внутри тура, чтобы перейти в другую комнату.
+    </div>
+  </div>
+
+  <script>
+    const tourConfig = {
+      "default": {
+        "firstScene": "exterior",
+        "sceneFadeDuration": 800,
+        "autoLoad": true,
+        "compass": false,
+        "showFullscreenCtrl": false,
+        "showZoomCtrl": true,
+        "hfov": 110
+      },
+      "scenes": {
+        "exterior": {
+          "title": "Вид снаружи",
+          "panorama": "./images/villa.png",
+          "hfov": 110,
+          "pitch": -5,
+          "yaw": 120,
+          "hotSpots": [
+            {
+              "pitch": 0,
+              "yaw": 75,
+              "type": "scene",
+              "text": "Зайти в дом",
+              "sceneId": "living",
+              "targetYaw": -20,
+              "targetPitch": 0
+            }
+          ]
+        },
+    
+        "living": {
+          "title": "Гостиная",
+          "panorama": "./images/living.jpg",
+          "hfov": 105,
+          "pitch": 0,
+          "yaw": 90,
+          "hotSpots": [
+            {
+              "pitch": 2,
+              "yaw": -85,
+              "type": "scene",
+              "text": "На улицу",
+              "sceneId": "exterior",
+              "targetYaw": 120
+            },
+            {
+              "pitch": -5,
+              "yaw": 180,
+              "type": "scene",
+              "text": "В спальню",
+              "sceneId": "bedroom",
+              "targetYaw": -10
+            },
+            {
+              "pitch": -20,
+              "yaw": -70,
+              "type": "scene",
+              "text": "На террасу",
+              "sceneId": "terrace"
+            }
+          ]
+        },
+
+        "bedroom": {
+          "title": "Спальня",
+          "panorama": "./images/bedroom.png",
+          "hfov": 100,
+          "pitch": 5,
+          "yaw": -30,
+          "hotSpots": [
+            {
+              "pitch": 0,
+              "yaw": 140,
+              "type": "scene",
+              "text": "На терассу",
+              "sceneId": "terrace"
+            },
+            {
+              "pitch": -5,
+              "yaw": -93,
+              "type": "scene",
+              "text": "Вернуться в гостиную",
+              "sceneId": "living"
+            }
+          ]
+        },
+
+        "terrace": {
+          "title": "Терраса",
+          "panorama": "./images/terrace.jpg",
+          "hfov": 115,
+          "pitch": -8,
+          "yaw": 90,
+          "hotSpots": [
+            {
+              "pitch": -25,
+              "yaw": 80,
+              "type": "scene",
+              "text": "Назад в дом",
+              "sceneId": "living"
+            }
+          ]
+        }
+      }
+    };
+
+    let viewer = pannellum.viewer('panorama', tourConfig);
+
+    const roomElements = document.querySelectorAll('.vt-room');
+    const currentRoomName = document.getElementById('current-room-name');
+
+    function updateActiveRoom(sceneId) {
+      roomElements.forEach(el => {
+        el.classList.remove('active');
+        if (el.dataset.scene === sceneId) {
+          el.classList.add('active');
+        }
+      });
+
+      const room = tourConfig.scenes[sceneId];
+      if (room) {
+        currentRoomName.textContent = room.title;
+      }
+    }
+
+    roomElements.forEach(roomEl => {
+      roomEl.addEventListener('click', () => {
+        const sceneId = roomEl.dataset.scene;
+        viewer.loadScene(sceneId);
+        updateActiveRoom(sceneId);
+      });
+    });
+
+    viewer.on('scenechange', function(sceneId) {
+      updateActiveRoom(sceneId);
+    });
+
+    setTimeout(() => {
+      updateActiveRoom('exterior');
+    }, 300);
+
+    document.getElementById('panorama').addEventListener('dblclick', function() {
+      viewer.toggleFullscreen();
+    });
+  </script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a09c118bbd18ec43',t:'MTc4MTEzMzIyNg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+    <section class="contacts section" id="contacts">
+      <div class="container">
+        <div class="contacts_wrapper">
+          <div class="contacts_info">
+            <span class="section_tag section_tag--light">Свяжитесь</span>
+            <h2 class="contacts_title">Забронируйте вашу лесную резиденцию</h2>
+            <p class="contacts_text">Оставьте заявку, и наш консьерж перезвонит вам в течение 7 минут. Мы поможем выбрать дом и ответим на любые вопросы.</p>
+            <div class="contacts_details">
+              <div class="contacts_detail">
+                <span class="contacts_detail-icon">📞</span>
+                <a href="tel:+79991234567">+7 (964) 671-11-95</a>
+              </div>
+              <div class="contacts_detail">
+                <span class="contacts_detail-icon">✉️</span>
+                <a href="mailto:hello@forestretreat.ru">forestretreat@.gmail.com</a>
+              </div>
+              <div class="contacts_detail">
+                <span class="contacts_detail-icon">📍</span>
+                <span>Ленинградская обл., Приозерский р-н, пос. Лесное</span>
+              </div>
+            </div>
+          </div>
+          <form class="form" action="#" method="post">
+            <div class="form_row">
+              <div class="form_group">
+                <label for="name" class="form_label">Ваше имя</label>
+                <input type="text" id="name" name="name" class="form_input" placeholder="Иван" required>
+              </div>
+              <div class="form_group">
+                <label for="phone" class="form_label">Телефон</label>
+                <input type="tel" id="phone" name="phone" class="form_input" placeholder="+7 999 000-00-00" required>
+              </div>
+            </div>
+            <div class="form_group">
+              <label for="email" class="form_label">Электронная почта</label>
+              <input type="email" id="email" name="email" class="form_input" placeholder="name@gmail.com" required>
+            </div>
+            <div class="form_group">
+              <label for="residence" class="form_label">Интересующая резиденция</label>
+              <select id="residence" name="residence" class="form_input form_select">
+                <option value="">Выберите домик</option>
+                <option value="cedar">Cedar Residence</option>
+                <option value="villa">Forest Villa</option>
+                <option value="lake">Lake Studio</option>
+              </select>
+            </div>
+            <div class="form_group">
+              <label for="message" class="form_label">Сообщение (необязательно)</label>
+              <textarea id="message" name="message" class="form_input form_textarea" rows="3" placeholder="Ваши пожелания..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            <p class="form_agree">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer_inner">
+      <div class="footer_brand">
+        <span class="logo_text">Лесная<span class="logo_text-accent">Резиденция</span></span>
+        <p class="footer_slogan">Тишина. Лес. Вы.</p>
+      </div>
+      <div class="footer_links">
+        <a href="#hero">Главная</a>
+        <a href="#catalog">Резиденции</a>
+        <a href="#virtual-tour">3D-Тур</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer_copy">
+        <p>© 2026 Лесная Резиденция. <span>Кудряшов Иван ИСП-224р.</span></p>
+        <a href="#hero" class="footer_top">↑ Наверх</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
